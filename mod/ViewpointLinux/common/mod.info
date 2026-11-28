@@ -1,0 +1,11 @@
+name=Viewpoint Linux ARM64
+id=ViewpointLinux
+author=Liam Davis
+modversion=0.1.0
+versionMin=42.22
+require=\ZombieBuddy
+description=Unofficial add-on that lets Project Viewpoint run on Linux ARM64 (e.g. Asahi Linux): Steam Audio and FMOD through native ARM64 libraries instead of Windows DLLs. Must load BEFORE Viewpoint. Contains no Viewpoint files. Not affiliated with the Project Viewpoint team.
+javaJarFile=media/java/ViewpointLinux.jar
+javaPkgName=viewpointlinux
+ZBVersionMin=2.3.0
+loadModBefore=Viewpoint

@@ -1,0 +1,6 @@
+build/
+mod/ViewpointLinux/42/media/java/
+mod/ViewpointLinux/42/media/native/
+*.so
+*.jar
+*.class
