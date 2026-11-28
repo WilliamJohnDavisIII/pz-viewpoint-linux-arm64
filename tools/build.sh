@@ -9,7 +9,7 @@ M=$R/mod/ViewpointLinux/42/media
 B=$R/build/java; rm -rf "$B"; mkdir -p "$B/classes"
 javac --release 25 -Xlint:all,-processing -d "$B/classes" -cp "$GAME/projectzomboid.jar:$GAME/ZombieBuddy.jar" $(find "$R/src" -name '*.java')
 printf 'Manifest-Version: 1.0\nImplementation-Title: ViewpointLinux\n' > "$B/MANIFEST.MF"
-jar cfm "$M/java/ViewpointLinux.jar" "$B/MANIFEST.MF" -C "$B/classes" .
+mkdir -p "$M/java"; jar cfm "$M/java/ViewpointLinux.jar" "$B/MANIFEST.MF" -C "$B/classes" .
 N=$M/native/linux-arm64; mkdir -p "$N"
 gcc -shared -fPIC -O2 -Wall -o "$N/libvplinux.so" "$R/native/vplinux.c" -ldl
 install -m644 "$SA/core/build/linux-arm64-release/src/core/libphonon.so" "$N/libphonon.so"
